@@ -1,37 +1,44 @@
-![Olim — Web, embarqué et homelab](./assets/profile-banner.svg)
+![MrOlim7 — Web, embedded systems and homelab](./assets/profile-banner.svg)
 
-# Salut, moi c’est Olim
+# Hi, I'm MrOlim7
 
-Je développe sur mon temps libre. J’aime faire dialoguer le logiciel et le matériel, du petit écran d’un Flipper Zero aux services que j’héberge chez moi.
+I build software in my spare time, from small apps for the Flipper Zero to web projects and tools I run on my own servers.
 
-[Mes projets](#projets) · [Technologies](#technologies) · [Tous mes dépôts](https://github.com/MrOlim7?tab=repositories)
+[Featured project](#featured-project) · [Other projects](#other-projects) · [Tech stack](#tech-stack) · [All repositories](https://github.com/MrOlim7?tab=repositories)
 
-## Projets
+## Featured project
 
-### [Codex Quotas pour Flipper Zero](https://github.com/MrOlim7/codex-quotas-flipper)
+### [Codex Quotas for Flipper Zero](https://github.com/MrOlim7/codex-quotas-flipper)
 
-Une appli en C qui affiche mes quotas Work et Codex sur le Flipper Zero, avec le temps restant avant chaque réinitialisation. Un relais Python sous Linux transmet les données par USB.
+A Flipper Zero app that shows how much of your 5-hour and weekly Work and Codex quotas you have left, and when they reset. The app is written in C, with a Python relay that sends quota data from a Linux PC over USB.
 
-[Contribution au catalogue officiel du Flipper Zero](https://github.com/flipperdevices/flipper-application-catalog/pull/1462)
+[![Codex Quotas last update](https://img.shields.io/github/last-commit/MrOlim7/codex-quotas-flipper?label=last%20update&style=flat-square&labelColor=1e2d48&color=176b87)](https://github.com/MrOlim7/codex-quotas-flipper/commits/main/)
+[![Flipper Apps Catalog submission status](https://img.shields.io/github/pulls/detail/state/flipperdevices/flipper-application-catalog/1462?label=Flipper%20catalog&style=flat-square&labelColor=1e2d48)](https://github.com/flipperdevices/flipper-application-catalog/pull/1462)
 
-### [BlueFox Tools](https://github.com/MrOlim7/BlueFox)
+<a href="https://github.com/MrOlim7/codex-quotas-flipper">
+  <img src="https://raw.githubusercontent.com/MrOlim7/codex-quotas-flipper/33d6cd51bf856fca905fc56b76ae0ece1ac8df94/source/flipper/catalog/quotas.png" width="256" height="128" alt="Codex Quotas demo on a Flipper Zero, showing 73% remaining for the 5-hour quota and 36% for the weekly quota">
+</a>
 
-Une boîte à outils Python pour comprendre et diagnostiquer un réseau depuis le terminal. J’y travaille sur des outils pour le DNS et les certificats TLS, ainsi que sur l’export des résultats.
+[Source and setup guide](https://github.com/MrOlim7/codex-quotas-flipper#install-and-run) · [Merged Flipper Apps Catalog submission](https://github.com/flipperdevices/flipper-application-catalog/pull/1462)
 
-### [BlueFox Stats](https://github.com/MrOlim7/BlueFox-Stats)
+## Other projects
 
-Une extension pour les navigateurs Chromium qui regroupe les statistiques des vidéos YouTube et des données utiles pour leur référencement.
+- **[BlueFox Tools](https://github.com/MrOlim7/BlueFox)** · A Python toolkit for network diagnostics from the terminal, with DNS and TLS checks and options for exporting results.
+- **[BlueFox Stats](https://github.com/MrOlim7/BlueFox-Stats)** · A Chromium extension that brings together YouTube video statistics and search optimization data.
 
-## Sur mon établi
+## On my workbench
 
-- **Électronique embarquée** · Je travaille sur du firmware pour ESP32 et je dessine mes premières cartes dans KiCad.
-- **Homelab** · J’auto-héberge des services avec Debian, Proxmox et Docker. J’expérimente avec la supervision et l’automatisation.
-- **Jeux web** · Je prototype un jeu solo narratif jouable dans le navigateur, avec une ville à explorer et des missions.
+- **Embedded systems** · Building ESP32 firmware and designing my first circuit boards in KiCad.
+- **Homelab** · Self-hosting services on Debian with Proxmox and Docker, and experimenting with monitoring and automation.
+- **Browser games** · Prototyping a single-player game with a story, an explorable city and missions.
 
-## Technologies
+## Tech stack
 
-- **Langages** · Python, JavaScript, C et Go
-- **Interfaces** · React, HTML et CSS
-- **Infrastructure et électronique** · Linux, Git, Docker, Proxmox et KiCad
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, C, Go |
+| Web | React, HTML, CSS |
+| Infrastructure | Linux, Git, Docker, Proxmox |
+| Hardware | ESP32, KiCad |
 
-Une idée d’amélioration ou un bug à signaler ? Tu peux ouvrir une issue dans [le dépôt du projet concerné](https://github.com/MrOlim7?tab=repositories).
+Found a bug or have a feature idea? Open an issue in [the relevant repository](https://github.com/MrOlim7?tab=repositories).
